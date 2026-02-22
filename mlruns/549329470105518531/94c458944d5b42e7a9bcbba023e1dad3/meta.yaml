@@ -1,0 +1,14 @@
+artifact_uri: file:///C:\Users\LENOVO\OneDrive\Desktop\EMIPredict-AI project folder\EMIPredict-AI\mlruns/549329470105518531/94c458944d5b42e7a9bcbba023e1dad3/artifacts
+end_time: 1762059673951
+entry_point_name: ''
+experiment_id: '549329470105518531'
+lifecycle_stage: active
+run_id: 94c458944d5b42e7a9bcbba023e1dad3
+run_name: Linear Regression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762059669002
+status: 3
+tags: []
+user_id: LENOVO

@@ -1,0 +1,14 @@
+artifact_uri: file:///C:\Users\LENOVO\OneDrive\Desktop\EMIPredict-AI project folder\EMIPredict-AI\mlruns/549329470105518531/dc4566fbd25e49109de8ac764af3b217/artifacts
+end_time: 1762059701050
+entry_point_name: ''
+experiment_id: '549329470105518531'
+lifecycle_stage: active
+run_id: dc4566fbd25e49109de8ac764af3b217
+run_name: Random Forest Regressor
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762059673960
+status: 4
+tags: []
+user_id: LENOVO

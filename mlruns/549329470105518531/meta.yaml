@@ -1,0 +1,7 @@
+artifact_location: file:///C:\Users\LENOVO\OneDrive\Desktop\EMIPredict-AI project
+  folder\EMIPredict-AI\mlruns/549329470105518531
+creation_time: 1762059668981
+experiment_id: '549329470105518531'
+last_update_time: 1762059668981
+lifecycle_stage: active
+name: EMI_Amount_Regression

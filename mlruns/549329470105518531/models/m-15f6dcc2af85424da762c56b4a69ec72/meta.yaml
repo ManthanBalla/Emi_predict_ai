@@ -1,0 +1,11 @@
+artifact_location: file:///C:\Users\LENOVO\OneDrive\Desktop\EMIPredict-AI project
+  folder\EMIPredict-AI\mlruns/549329470105518531/models/m-15f6dcc2af85424da762c56b4a69ec72/artifacts
+creation_timestamp: 1762060193579
+experiment_id: '549329470105518531'
+last_updated_timestamp: 1762060198886
+model_id: m-15f6dcc2af85424da762c56b4a69ec72
+model_type: null
+name: model
+source_run_id: 252a47291da84497bc81898579d785f5
+status: 2
+status_message: null

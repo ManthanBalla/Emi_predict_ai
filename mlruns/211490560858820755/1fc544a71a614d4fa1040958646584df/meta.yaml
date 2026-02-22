@@ -1,0 +1,14 @@
+artifact_uri: file:///C:\Users\LENOVO\OneDrive\Desktop\EMIPredict-AI project folder\EMIPredict-AI\mlruns/211490560858820755/1fc544a71a614d4fa1040958646584df/artifacts
+end_time: 1762059651933
+entry_point_name: ''
+experiment_id: '211490560858820755'
+lifecycle_stage: active
+run_id: 1fc544a71a614d4fa1040958646584df
+run_name: Random Forest Classifier
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762059615067
+status: 3
+tags: []
+user_id: LENOVO

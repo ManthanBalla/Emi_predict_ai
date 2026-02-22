@@ -1,0 +1,31 @@
+================================================================================
+COMPREHENSIVE EDA REPORT - EMIPredict AI
+================================================================================
+
+Generated: 2025-11-01 20:42:55
+
+DATASET OVERVIEW
+--------------------------------------------------------------------------------
+Total Records: 404,800
+Total Features: 27
+Memory Usage: 253.92 MB
+
+KEY INSIGHTS
+--------------------------------------------------------------------------------
+1. [High] Risk Management
+   81.6% of applications are high-risk or not eligible.
+   Action: Implement stricter pre-qualification criteria and risk-based pricing strategies.
+
+2. [Medium] Product Strategy
+   E-commerce Shopping EMI has highest approval rate (26.3%), while Vehicle EMI has lowest (10.6%).
+   Action: Focus marketing efforts on E-commerce Shopping EMI and improve underwriting for Vehicle EMI.
+
+3. [High] Automation
+   Implement AI-powered instant approval for low-risk applicants.
+   Action: Deploy ML models to production with real-time scoring capabilities.
+
+4. [Medium] Customer Experience
+   Provide personalized EMI recommendations based on financial profile.
+   Action: Develop recommendation engine using customer segmentation.
+
+================================================================================

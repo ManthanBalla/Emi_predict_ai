@@ -1,0 +1,22 @@
+artifact_path: file:///C:\Users\LENOVO\OneDrive\Desktop\EMIPredict-AI project folder\EMIPredict-AI\mlruns/549329470105518531/models/m-95f78bff1a1142eca55e269fb37a1bb9/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.1
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+mlflow_version: 3.4.0
+model_id: m-95f78bff1a1142eca55e269fb37a1bb9
+model_size_bytes: 2318
+model_uuid: m-95f78bff1a1142eca55e269fb37a1bb9
+prompts: null
+run_id: 94c458944d5b42e7a9bcbba023e1dad3
+utc_time_created: '2025-11-02 05:01:10.144458'

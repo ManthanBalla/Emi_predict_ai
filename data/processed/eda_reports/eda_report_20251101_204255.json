@@ -1,0 +1,556 @@
+{
+    "basic_statistics": {
+        "shape": {
+            "rows": 404800,
+            "columns": 27
+        },
+        "memory_usage_mb": 253.92,
+        "data_types": {
+            "float64": 15,
+            "object": 9,
+            "int64": 3
+        },
+        "missing_values": {
+            "total": 0,
+            "columns_with_missing": 0,
+            "percentage": 0.0
+        },
+        "duplicates": {
+            "count": 36,
+            "percentage": 0.01
+        }
+    },
+    "univariate_analysis": {
+        "numerical_features": {
+            "age": {
+                "mean": 38.87582509881423,
+                "median": 38.0,
+                "std": 9.303538148767428,
+                "min": 26.0,
+                "max": 59.0,
+                "q25": 32.0,
+                "q75": 48.0,
+                "skewness": 0.652413416057771,
+                "kurtosis": -0.5463853924509268
+            },
+            "monthly_salary": {
+                "mean": 56712.838893280634,
+                "median": 51700.0,
+                "std": 28222.833402811673,
+                "min": 3967.0,
+                "max": 128900.0,
+                "q25": 35400.0,
+                "q75": 72800.0,
+                "skewness": 0.7620396927577385,
+                "kurtosis": 0.03814949236403997
+            },
+            "years_of_employment": {
+                "mean": 5.364079298418974,
+                "median": 3.2,
+                "std": 6.079134508127967,
+                "min": 0.5,
+                "max": 36.0,
+                "q25": 1.2,
+                "q75": 7.2,
+                "skewness": 2.147970458551945,
+                "kurtosis": 5.435787487223886
+            },
+            "monthly_rent": {
+                "mean": 5698.879488636364,
+                "median": 0.0,
+                "std": 8602.660430174421,
+                "min": 0.0,
+                "max": 80000.0,
+                "q25": 0.0,
+                "q75": 10400.0,
+                "skewness": 1.6530583972063961,
+                "kurtosis": 2.7698611434371943
+            },
+            "family_size": {
+                "mean": 2.9404249011857706,
+                "median": 3.0,
+                "std": 1.075199267966697,
+                "min": 1.0,
+                "max": 5.0,
+                "q25": 2.0,
+                "q75": 4.0,
+                "skewness": 0.022210811384430533,
+                "kurtosis": -0.6119045989576501
+            },
+            "dependents": {
+                "mean": 1.9404249011857708,
+                "median": 2.0,
+                "std": 1.075199267966697,
+                "min": 0.0,
+                "max": 4.0,
+                "q25": 1.0,
+                "q75": 3.0,
+                "skewness": 0.022210811384430103,
+                "kurtosis": -0.6119045989576497
+            },
+            "school_fees": {
+                "mean": 4624.575592885375,
+                "median": 3000.0,
+                "std": 5061.074400739874,
+                "min": 0.0,
+                "max": 15000.0,
+                "q25": 0.0,
+                "q75": 9000.0,
+                "skewness": 0.584344676407895,
+                "kurtosis": -1.1440087550090752
+            },
+            "college_fees": {
+                "mean": 4066.253705533597,
+                "median": 0.0,
+                "std": 7319.344288871424,
+                "min": 0.0,
+                "max": 25000.0,
+                "q25": 0.0,
+                "q75": 6500.0,
+                "skewness": 1.539982428297615,
+                "kurtosis": 0.8844365985614489
+            },
+            "travel_expenses": {
+                "mean": 5687.497776679842,
+                "median": 4900.0,
+                "std": 3392.671132067498,
+                "min": 600.0,
+                "max": 30300.0,
+                "q25": 3200.0,
+                "q75": 7400.0,
+                "skewness": 1.3559369251378237,
+                "kurtosis": 2.5126853437599115
+            },
+            "groceries_utilities": {
+                "mean": 12804.999505928854,
+                "median": 11400.0,
+                "std": 6993.853745073987,
+                "min": 1800.0,
+                "max": 71200.0,
+                "q25": 7700.0,
+                "q75": 16400.0,
+                "skewness": 1.2289676223747947,
+                "kurtosis": 2.0431398954620823
+            },
+            "other_monthly_expenses": {
+                "mean": 7119.309782608696,
+                "median": 6000.0,
+                "std": 4510.447300437068,
+                "min": 600.0,
+                "max": 42900.0,
+                "q25": 3800.0,
+                "q75": 9300.0,
+                "skewness": 1.4049944944465216,
+                "kurtosis": 2.6761733791334983
+            },
+            "current_emi_amount": {
+                "mean": 4291.417490118577,
+                "median": 0.0,
+                "std": 6236.883905699582,
+                "min": 0.0,
+                "max": 20000.0,
+                "q25": 0.0,
+                "q75": 8000.0,
+                "skewness": 1.2345480936765751,
+                "kurtosis": 0.24853444779114353
+            },
+            "credit_score": {
+                "mean": 700.0277396245059,
+                "median": 701.0,
+                "std": 72.95057770028076,
+                "min": 300.0,
+                "max": 850.0,
+                "q25": 654.0,
+                "q75": 748.0,
+                "skewness": -0.6020513708626061,
+                "kurtosis": 2.665599122603137
+            },
+            "bank_balance": {
+                "mean": 236358.38846343872,
+                "median": 195900.0,
+                "std": 166787.11031962486,
+                "min": 6100.0,
+                "max": 665050.0,
+                "q25": 105300.0,
+                "q75": 329200.0,
+                "skewness": 0.928523285851163,
+                "kurtosis": 0.12878536618604564
+            },
+            "emergency_fund": {
+                "mean": 93244.6618083004,
+                "median": 74000.0,
+                "std": 70042.0135809447,
+                "min": 1400.0,
+                "max": 267600.0,
+                "q25": 38600.0,
+                "q75": 130200.0,
+                "skewness": 0.9967666880580878,
+                "kurtosis": 0.1614922832745478
+            },
+            "requested_amount": {
+                "mean": 356382.5049407115,
+                "median": 236000.0,
+                "std": 308150.72494641825,
+                "min": 10000.0,
+                "max": 1049000.0,
+                "q25": 124000.0,
+                "q75": 494000.0,
+                "skewness": 1.0532553595506644,
+                "kurtosis": -0.12697929498302063
+            },
+            "requested_tenure": {
+                "mean": 29.1266773715415,
+                "median": 25.0,
+                "std": 18.10085428289857,
+                "min": 3.0,
+                "max": 84.0,
+                "q25": 15.0,
+                "q75": 40.0,
+                "skewness": 0.9186795002030428,
+                "kurtosis": 0.31434869644498775
+            }
+        },
+        "categorical_features": {
+            "gender": {
+                "unique_values": 8,
+                "most_common": "Male",
+                "most_common_count": 237427,
+                "most_common_percentage": 58.65
+            },
+            "marital_status": {
+                "unique_values": 2,
+                "most_common": "Married",
+                "most_common_count": 307837,
+                "most_common_percentage": 76.05
+            },
+            "education": {
+                "unique_values": 4,
+                "most_common": "Graduate",
+                "most_common_count": 183419,
+                "most_common_percentage": 45.31
+            },
+            "employment_type": {
+                "unique_values": 3,
+                "most_common": "Private",
+                "most_common_count": 283099,
+                "most_common_percentage": 69.94
+            },
+            "company_type": {
+                "unique_values": 5,
+                "most_common": "Large Indian",
+                "most_common_count": 121139,
+                "most_common_percentage": 29.93
+            },
+            "house_type": {
+                "unique_values": 3,
+                "most_common": "Rented",
+                "most_common_count": 161601,
+                "most_common_percentage": 39.92
+            },
+            "existing_loans": {
+                "unique_values": 2,
+                "most_common": "No",
+                "most_common_count": 243227,
+                "most_common_percentage": 60.09
+            },
+            "emi_scenario": {
+                "unique_values": 5,
+                "most_common": "Home Appliances EMI",
+                "most_common_count": 80988,
+                "most_common_percentage": 20.01
+            }
+        },
+        "classification_target": {
+            "distribution": {
+                "Not_Eligible": 312868,
+                "Eligible": 74444,
+                "High_Risk": 17488
+            },
+            "percentages": {
+                "Not_Eligible": 77.29,
+                "Eligible": 18.39,
+                "High_Risk": 4.32
+            }
+        },
+        "regression_target": {
+            "mean": 6763.602156101779,
+            "median": 4211.2,
+            "std": 7741.263317050573,
+            "min": 500.0,
+            "max": 91040.4
+        }
+    },
+    "bivariate_analysis": {
+        "regression_correlations": {
+            "monthly_salary": 0.5475205733760201,
+            "bank_balance": 0.44144636334305765,
+            "emergency_fund": 0.401016041824148,
+            "credit_score": 0.2760167939063018,
+            "current_emi_amount": -0.2710458440940787,
+            "years_of_employment": 0.028887394234507757,
+            "requested_amount": -0.0021910293256659687,
+            "age": -0.0008478468994347857
+        },
+        "classification_feature_stats": {
+            "monthly_salary": {
+                "Not_Eligible": {
+                    "mean": 51703.10168185944,
+                    "median": 47100.0,
+                    "std": 25903.35788601774
+                },
+                "Eligible": {
+                    "mean": 75280.35924990597,
+                    "median": 72600.0,
+                    "std": 29211.02830178621
+                },
+                "High_Risk": {
+                    "mean": 67299.86865279048,
+                    "median": 63600.0,
+                    "std": 27792.108803751336
+                }
+            },
+            "credit_score": {
+                "Not_Eligible": {
+                    "mean": 693.2779862433998,
+                    "median": 694.0,
+                    "std": 72.4191266057196
+                },
+                "Eligible": {
+                    "mean": 724.7876121648487,
+                    "median": 726.0,
+                    "std": 69.87642877317799
+                },
+                "High_Risk": {
+                    "mean": 715.3844350411711,
+                    "median": 715.0,
+                    "std": 70.09274237798337
+                }
+            },
+            "current_emi_amount": {
+                "Not_Eligible": {
+                    "mean": 4881.515846938645,
+                    "median": 0.0,
+                    "std": 6323.854957313597
+                },
+                "Eligible": {
+                    "mean": 2154.7619687281717,
+                    "median": 0.0,
+                    "std": 5372.974188460765
+                },
+                "High_Risk": {
+                    "mean": 2829.7461116193963,
+                    "median": 0.0,
+                    "std": 5852.710096913377
+                }
+            },
+            "bank_balance": {
+                "Not_Eligible": {
+                    "mean": 212792.02730864135,
+                    "median": 177500.0,
+                    "std": 152652.81735254763
+                },
+                "Eligible": {
+                    "mean": 323735.14722475957,
+                    "median": 293600.0,
+                    "std": 188279.16212055465
+                },
+                "High_Risk": {
+                    "mean": 286020.14810155536,
+                    "median": 251650.0,
+                    "std": 176667.16483441228
+                }
+            }
+        },
+        "emi_scenario_analysis": {
+            "requested_amount": {
+                "E-commerce Shopping EMI": {
+                    "mean": 104901.43,
+                    "median": 105000.0,
+                    "min": 10000.0,
+                    "max": 200000.0
+                },
+                "Education EMI": {
+                    "mean": 274665.18,
+                    "median": 275000.0,
+                    "min": 50000.0,
+                    "max": 500000.0
+                },
+                "Home Appliances EMI": {
+                    "mean": 159885.16,
+                    "median": 160000.0,
+                    "min": 20000.0,
+                    "max": 300000.0
+                },
+                "Personal Loan EMI": {
+                    "mean": 524362.13,
+                    "median": 525000.0,
+                    "min": 50000.0,
+                    "max": 1000000.0
+                },
+                "Vehicle EMI": {
+                    "mean": 718150.08,
+                    "median": 792000.0,
+                    "min": 80000.0,
+                    "max": 1049000.0
+                }
+            },
+            "max_monthly_emi": {
+                "E-commerce Shopping EMI": {
+                    "mean": 6792.05,
+                    "median": 4235.0,
+                    "min": 500.0,
+                    "max": 74250.0
+                },
+                "Education EMI": {
+                    "mean": 6761.4,
+                    "median": 4200.0,
+                    "min": 500.0,
+                    "max": 84651.6
+                },
+                "Home Appliances EMI": {
+                    "mean": 6756.09,
+                    "median": 4219.6,
+                    "min": 500.0,
+                    "max": 88200.0
+                },
+                "Personal Loan EMI": {
+                    "mean": 6735.14,
+                    "median": 4200.0,
+                    "min": 500.0,
+                    "max": 80784.0
+                },
+                "Vehicle EMI": {
+                    "mean": 6773.35,
+                    "median": 4200.0,
+                    "min": 500.0,
+                    "max": 91040.4
+                }
+            },
+            "eligibility_distribution": {
+                "E-commerce Shopping EMI": {
+                    "Eligible": 26.32,
+                    "High_Risk": 4.95,
+                    "Not_Eligible": 68.74
+                },
+                "Education EMI": {
+                    "Eligible": 17.73,
+                    "High_Risk": 4.76,
+                    "Not_Eligible": 77.5
+                },
+                "Home Appliances EMI": {
+                    "Eligible": 26.0,
+                    "High_Risk": 5.19,
+                    "Not_Eligible": 68.81
+                },
+                "Personal Loan EMI": {
+                    "Eligible": 11.34,
+                    "High_Risk": 3.42,
+                    "Not_Eligible": 85.25
+                },
+                "Vehicle EMI": {
+                    "Eligible": 10.56,
+                    "High_Risk": 3.29,
+                    "Not_Eligible": 86.15
+                }
+            }
+        }
+    },
+    "multivariate_analysis": {
+        "dti_ratio": {
+            "mean": 8.148620750428634,
+            "median": 0.0,
+            "std": 13.352645723459672
+        },
+        "eti_ratio": {
+            "mean": 78.49911829370885,
+            "median": 70.08016064257029,
+            "std": 57.45922410755943
+        },
+        "savings_ratio": {
+            "mean": 73.77941699212455,
+            "median": 70.85274086670995,
+            "std": 63.452303503595815
+        },
+        "affordability_score": {
+            "mean": 124.37651827708237,
+            "median": 114.30480681280557,
+            "std": 46.25031141940337
+        }
+    },
+    "business_insights": {
+        "credit_score_impact": {
+            "eligible_avg": 724.7876121648487,
+            "not_eligible_avg": 693.2779862433998,
+            "difference": 31.5096259214489
+        },
+        "salary_impact": {
+            "Eligible": 75280.35924990597,
+            "High_Risk": 67299.86865279048,
+            "Not_Eligible": 51703.10168185944
+        },
+        "existing_loans_impact": {
+            "No": {
+                "Eligible": 25.779621505836115,
+                "High_Risk": 5.607107763529543,
+                "Not_Eligible": 68.61327073063434
+            },
+            "Yes": {
+                "Eligible": 7.266684408904952,
+                "High_Risk": 2.3828238628978853,
+                "Not_Eligible": 90.35049172819716
+            }
+        },
+        "risk_distribution": {
+            "high_risk_percentage": 4.320158102766798,
+            "not_eligible_percentage": 77.2895256916996,
+            "total_risky_percentage": 81.60968379446639
+        },
+        "best_emi_scenarios": {
+            "E-commerce Shopping EMI": 26.316894796659586,
+            "Home Appliances EMI": 26.00138292092656,
+            "Education EMI": 17.734921301672806,
+            "Personal Loan EMI": 11.33860212398123,
+            "Vehicle EMI": 10.558177460403746
+        },
+        "age_group_approval": {
+            "25-30": 18.91264325875309,
+            "31-40": 18.243895431057318,
+            "41-50": 18.412443676316276,
+            "51+": 18.373856080865576
+        }
+    },
+    "recommendations": [
+        {
+            "category": "Risk Management",
+            "priority": "High",
+            "recommendation": "81.6% of applications are high-risk or not eligible.",
+            "action": "Implement stricter pre-qualification criteria and risk-based pricing strategies."
+        },
+        {
+            "category": "Product Strategy",
+            "priority": "Medium",
+            "recommendation": "E-commerce Shopping EMI has highest approval rate (26.3%), while Vehicle EMI has lowest (10.6%).",
+            "action": "Focus marketing efforts on E-commerce Shopping EMI and improve underwriting for Vehicle EMI."
+        },
+        {
+            "category": "Automation",
+            "priority": "High",
+            "recommendation": "Implement AI-powered instant approval for low-risk applicants.",
+            "action": "Deploy ML models to production with real-time scoring capabilities."
+        },
+        {
+            "category": "Customer Experience",
+            "priority": "Medium",
+            "recommendation": "Provide personalized EMI recommendations based on financial profile.",
+            "action": "Develop recommendation engine using customer segmentation."
+        }
+    ],
+    "metadata": {
+        "generated_at": "2025-11-01T20:42:55.440352",
+        "dataset_shape": {
+            "rows": 404800,
+            "columns": 27
+        },
+        "total_insights": 6
+    }
+}

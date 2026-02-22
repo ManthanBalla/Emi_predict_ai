@@ -1,0 +1,14 @@
+artifact_uri: file:///C:\Users\LENOVO\OneDrive\Desktop\EMIPredict-AI project folder\EMIPredict-AI\mlruns/211490560858820755/6a80ddcc5fc54766a8b5552b812f0cbd/artifacts
+end_time: 1762058726532
+entry_point_name: ''
+experiment_id: '211490560858820755'
+lifecycle_stage: active
+run_id: 6a80ddcc5fc54766a8b5552b812f0cbd
+run_name: XGBoost Classifier
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762058706473
+status: 3
+tags: []
+user_id: LENOVO

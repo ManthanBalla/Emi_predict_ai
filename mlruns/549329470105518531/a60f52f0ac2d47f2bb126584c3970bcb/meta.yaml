@@ -1,0 +1,14 @@
+artifact_uri: file:///C:\Users\LENOVO\OneDrive\Desktop\EMIPredict-AI project folder\EMIPredict-AI\mlruns/549329470105518531/a60f52f0ac2d47f2bb126584c3970bcb/artifacts
+end_time: 1762060274458
+entry_point_name: ''
+experiment_id: '549329470105518531'
+lifecycle_stage: active
+run_id: a60f52f0ac2d47f2bb126584c3970bcb
+run_name: XGBoost Regressor
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762060258266
+status: 3
+tags: []
+user_id: LENOVO

@@ -1,0 +1,14 @@
+artifact_uri: file:///C:\Users\LENOVO\OneDrive\Desktop\EMIPredict-AI project folder\EMIPredict-AI\mlruns/211490560858820755/5cee4ff08c7b455f9cd0d3dfd31bd374/artifacts
+end_time: 1762059565719
+entry_point_name: ''
+experiment_id: '211490560858820755'
+lifecycle_stage: active
+run_id: 5cee4ff08c7b455f9cd0d3dfd31bd374
+run_name: Gradient Boosting Classifier
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762058726552
+status: 4
+tags: []
+user_id: LENOVO

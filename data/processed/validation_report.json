@@ -1,0 +1,12 @@
+{
+    "schema_validation": {
+        "required_columns": true,
+        "data_types": true,
+        "no_empty_columns": true,
+        "classification_target_valid": true,
+        "regression_target_valid": true
+    },
+    "data_quality": {
+        "missing_values_acceptable": true,
+        "duplicates": {
+            "count": 
